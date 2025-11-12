@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>個人履歷｜詹力維</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- A4 容器（用 section 作為頁面容器） -->
+  <section class="page">
+
+    <!-- 頁首：標題 + Slogan -->
+    <header>
+      <h1>個人簡介</h1>
+      <p class="slogan">ride for life
+
+      </p>
+    </header>
+
+    <!-- 兩欄內容 -->
+    <section id="content">
+      <!-- 側邊欄：基本資料 + 聯絡 + 技能 -->
+      <aside>
+        <section class="avatar-wrap">
+          <!-- 請把 image/avatar.jpg 換成你的照片（先壓縮） -->
+          <img src="大頭照.jpg" alt="個人照片" class="avatar-img">
+        </section>
+
+        <article class="basic">
+          <h2>個人基本資訊</h2>
+          <section>
+            <p><strong>姓名：</strong>詹力維</p>
+            <p><strong>就讀：</strong>中原大學 資訊管理學系</p>
+          </section>
+          <section>
+            <h3>關於我</h3>
+            <p>
+              我是一位勇於嘗試、樂於挑戰新事物的人，喜歡透過實作累積經驗並持續迭代。
+              在團隊合作中重視溝通與紀律，遇到問題會冷靜分析、拆解並逐步驗證。
+              閒暇時喜歡騎車，培養了專注與耐心，也讓我懂得在速度與安全間拿捏平衡。
+            </p>
+          </section>
+        </article>
+
+        <nav class="contact">
+          <h2>聯絡資訊</h2>
+          <p>Phone：0906857720</p>
+          <p>Email：<a href="mailto:lw94.chan@gmail.com:">
+             lw94.chan@gmail.com</a>
+          
+          </p>
+          <p>IG：<a href="https://www.instagram.com/lw0324" target="_blank" rel="noopener">lw0324</a></p>
+        </nav>
+
+        <article class="skills">
+          <h2>專業與技能</h2>
+
+          <!-- 用 section 當技能列，利用 CSS ::after 畫進度條；以 CSS 變數控制百分比 -->
+          <section class="skill" style="--level:90%;">HTML / CSS</section>
+          <section class="skill" style="--level:75%;">Python（資料處理）</section>
+          <section class="skill" style="--level:70%;">Excel / Google Sheets</section>
+          <section class="skill" style="--level:65%;">Git / GitHub</section>
+
+          <h3>證照</h3>
+          <ul>
+            <li>GEPT 全民英檢中級</li>
+            <li>電腦軟體應用乙級</li>
+          </ul>
+        </article>
+
+      </aside>
+
+      <!-- 右側主內容：經歷 / 學歷 -->
+      <section class="main">
+        <article>
+          <h2>經歷</h2>
+
+          <!-- 至少三個經歷，每個包含圖片、文字（50字+）、成果連結 -->
+          <section class="exp">
+            <img src="wistron.jpg" alt="緯創實習 Auto Compiler 系統畫面">
+            <div class="exp-body">
+              <h3>緯創實習</h3>
+              <p>
+                暑期於緯創軟韌體部門進行實習，從需求釐清、流程規劃到功能測試皆有實作。
+                我負責撰寫核心模組與文件，並建立簡易測試腳本以提升驗證效率。
+                透過迭代回饋，我學會在真實團隊環境中溝通協作與版本控管。
+              </p>
+              <p class="links">
+                <a href="https://example.com/demo" target="_blank" rel="noopener">專案簡介</a>
+              </p>
+            </div>
+          </section>
+
+          <section class="exp">
+            <img src="安親.jpg" alt="安親班助理老師教學情境">
+            <div class="exp-body">
+              <h3>安親班助理老師 — 教學與行政協助</h3>
+              <p>
+                於國小安親班協助課後輔導、秩序維護與行政工作。
+                透過與學生與家長的日常溝通，訓練了耐心與傾聽能力
+                也在活動統整與時間安排上更有效率，能在壓力下保持品質完成工作。
+              </p>
+              <p class="links">
+                <a href="https://example.com/activity" target="_blank" rel="noopener">活動照片</a>
+              </p>
+            </div>
+          </section>
+
+          <section class="exp">
+            <img src="AMI.png" alt="個人網頁與作品截圖">
+            <div class="exp-body">
+              <h3>實習專案-auto_compiler</h3>
+              <p>
+                為提升部門工作效率，開發自動編譯程式，解決繁雜步驟浪費的時間
+                系統內容包括python腳本、批次檔，透過gitlab中的CI/CD去執行。
+              </p>
+              <p class="links">
+                <a href="https://你的github帳號.github.io/" target="_blank" rel="noopener">GitHub Pages</a>
+              </p>
+            </div>
+          </section>
+        </article>
+
+        <article>
+          <h2>學歷</h2>
+          <section class="edu">
+            <h3>中原大學 資訊管理學系</h3>
+            <p>
+              修習資料庫、系統分析、程式設計與網頁設計等課程，對資訊系統開發與資料分析具高度興趣。
+              期待結合技術與管理思維，投入資訊科技與智慧應用領域。
+            </p>
+          </section>
+        </article>
+      </section>
+    </section>
+
+    <footer>© 2025 詹力維 | All rights reserved.</footer>
+  </section>
+</body>
+</html>
